@@ -1,0 +1,45 @@
+[
+  {
+    "title": "원클릭 보험료 비교",
+    "company": "인스밸리",
+    "summary": "한 번 입력으로 여러 보험료 비교",
+    "button": "더 쉬운 내보험 비교",
+    "icon": "compare",
+    "url": "https://m.insvalley.com/mini/theme/issue/goods/oneclick_market.jsp?market_cd=D03&ac=FIV_B_PS_prisun"
+  },
+  {
+    "title": "내보험찾기 · 보장분석",
+    "company": "인스밸리",
+    "summary": "흩어진 내 보험을 확인하고 분석받기",
+    "icon": "analysis",
+    "url": "https://m.insvalley.com/mini/theme/easy_find/company/l/main.jsp?landing_type=A&ac=FIV_B_PS_prisun"
+  },
+  {
+    "title": "맞춤보험 추천",
+    "company": "인스밸리",
+    "summary": "연령대별 가입금액 보고 추천받기",
+    "icon": "recommend",
+    "url": "https://m.insvalley.com/mini/theme/match/goods/c/step1.jsp?ac=FIV_B_PS_prisun"
+  },
+  {
+    "title": "실손보험 패키지",
+    "company": "인스밸리",
+    "summary": "실손보험과 맞춤 보험 함께 보기",
+    "icon": "hospital",
+    "url": "https://m.insvalley.com/mini/goods/set/set_plan_landing.jsp?market_cd=D01&ac=FIV_B_PS_prisun"
+  },
+  {
+    "title": "보험나이 계산기",
+    "company": "인스밸리",
+    "summary": "보험료가 바뀌는 날 확인하기",
+    "icon": "age",
+    "url": "https://m.insvalley.com/mini/goods/calculInsuAgeIntro.jsp?ac=FIV_B_PS_prisun"
+  },
+  {
+    "title": "보험 비교",
+    "company": "cancerok.com",
+    "summary": "보험 상품 비교",
+    "icon": "search",
+    "url": "http://m.cancerok.com/?adins_no=6420"
+  }
+]
